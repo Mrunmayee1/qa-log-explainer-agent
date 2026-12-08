@@ -1,0 +1,5 @@
+2026-03-13 09:00:00 [INFO] Suite started: smoke (synthetic example)
+2026-03-13 09:00:02 [PASS] test_login_valid_user (1.8s)
+2026-03-13 09:00:04 [PASS] test_search_returns_results (2.2s)
+2026-03-13 09:00:05 [PASS] test_logout (0.8s)
+2026-03-13 09:00:06 [INFO] Suite finished
